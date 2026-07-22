@@ -1,0 +1,21 @@
+# Local secrets
+.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+*.code-workspace
+
+# Temporary and generated files
+*.bak
+*.tmp
+*.log
+*.zip
+__pycache__/
+
+# SQL Server local exports
+exports/
