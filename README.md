@@ -1,6 +1,6 @@
 # SQL Server Sales Data Warehouse
 
-A portfolio-ready SQL Server data warehouse that integrates CRM and ERP CSV extracts into a layered analytical model.
+SQL Server data warehouse that integrates CRM and ERP CSV extracts into a layered analytical model.
 
 I first implemented the core warehouse by following Data with Baraa's hands-on SQL data warehouse tutorial.I then adapted the project for Apple Silicon macOS using Docker Desktop, SQL Server 2022, Visual Studio Code, and Microsoft's SQL Server (mssql)extension. I also extended it with ETL audit logging, repeatable orchestration scripts, stronger validation, and analytical SQL examples.
 
